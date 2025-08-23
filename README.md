@@ -1,2 +1,2 @@
 # LocStor-App
-LocSto App é um projecto que usa o local Storage do Browser do usuário para guardar informações como se fosse uma base de dados.
+LocSto App é um projecto web que usa o localStorage de um Browser para guardar informações e recupera-las.
