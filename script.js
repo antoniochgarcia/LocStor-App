@@ -16,24 +16,23 @@ function salvar(){
 
 function showMensage(){
     var msg= document.querySelector("#mensagem");
+    msg.style.visibility = "visible";
     msg.innerHTML = "";
 
     if(listaUsers.length == 0){
         console.log("Vetor vazio, insira algum valor");
-        msg.innerHTML += "Não há nada salvo no vetor! <br> insira valores nele para continuar";
+        msg.innerHTML += "<p id='erromsg'>Não há nada salvo no vetor! <br> insira valores nele para continuar</p>";
     }else{
-        msg.innerHTML += "<h3>Dados Salvos:</h3>";
+        msg.innerHTML += "<h2>Dados Salvos:</h2>";
         msg.innerHTML += `<h4>Nome   |   Idade</h4>`;
 
         for(let user of listaUsers){
             //Mensagem no Frotend
-            msg.innerHTML += `<br>${user.name}  --  ${user.age}`;
+            msg.innerHTML += `<p>${user.name}  |  ${user.age} anos de idade<br></p>`;
 
             //Mensagem no console
             console.log("Nome | Idade");
-            console.log (`${user.name}  -- ${user.age}`);
+            console.log (`${user.name}  | ${user.age} anos de idade`);
         }   
     } 
 }
-
-
